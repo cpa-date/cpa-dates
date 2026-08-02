@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+# If love-profiles is NOT at the root of your git repo, uncomment and set:
+base = "love-profiles"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
