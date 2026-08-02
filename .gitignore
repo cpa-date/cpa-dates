@@ -1,0 +1,7 @@
+node_modules
+.next
+
+# sqlite runtime data + uploaded photos
+/data/*.db
+/data/*.db-*
+/public/uploads/
